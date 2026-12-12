@@ -234,7 +234,7 @@
     "lodash": "catalog:",
     "mammoth": "1.11.0",
     "mime-types": "catalog:",
-    "mongodb": "6.11.0",
+    "mongodb": "7.9.0",
     "n8n-nodes-base": "workspace:*",
     "n8n-workflow": "workspace:*",
     "openai": "5.12.2",
